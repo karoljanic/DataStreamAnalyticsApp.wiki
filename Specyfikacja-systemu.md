@@ -28,16 +28,20 @@ W zakresie systemu znajduje się pobieranie danych z wybranych stron internetowy
 - Obsługa kont użytkowników.
     - Zakładanie konta.
     - Logowanie się na konto.
-    - Edycja informacji związanych z kontem / Usuwanie konta
+    - Edycja informacji związanych z kontem / Usuwanie konta.
 - Możliwość zapisania przeprowadzonego zapytania.
     - Powiązanie zapisanego zapytania z kontem użytkownika.
     - Odtworzenie zapytania w późniejszym czasie.
     - Zastosowanie zapytania dla innego przedziału czasowego.
     - Modyfikowanie / Usuwanie zapisanych zapytań.
+- Konta administratorskie o większym uprzywilejowaniu 
+    - Możliwość modyfikacji zapytań znajdujących się na stronie głównej aplikacji
 
 ## Niefunkcjonalne
 - Nadążanie przetwarzania za codziennym przypływem danych
 - Autonomiczność w pobieraniu danych
 - Prosta i przyjemna dla użytkownika obsługa systemu
+- Obsługa wielu użytkowników
+- Bezpieczeństwo przechowywanych danych
 
 # Przypadki użycia 
