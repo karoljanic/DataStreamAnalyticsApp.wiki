@@ -13,3 +13,4 @@ W celu wyboru odpowiednego algorytmu tworzenia szkiców danych oraz języka prog
 
 ![Wykres 3](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/charts/times-fast-exp-sketch-python-cpp.png)
 
+Powyższe wykresy potwierdzają oczekiwaną przewagę FastExpSketch nad ExpSketch oraz języka C++ nad Pythonem.
