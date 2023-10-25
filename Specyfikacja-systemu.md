@@ -11,13 +11,13 @@ W zakresie systemu znajduje się pobieranie danych z wybranych stron internetowy
     - Dobranie tagów danych.
     - Łatwa podmiana scrapera do pobierania innego strumienia danych.
     - Załączanie gotowego strumienia danych.
-- Przetwarzanie i agregowanie danych ze wsparciem dla operacji sumy i przekroju.
+- Przetwarzanie i agregowanie danych ze wsparciem dla operacji sumy, przekroju i różnicy.
     - Implementacja algorytmu FastExpSketch.
 - Przechowywanie przetworzonych danych.
     - Zapis i odczyt z bazy.
 - Możliwość tworzenia zapytań przez użytkownika.
     - Wybór strumienia danych.
-    - Specyfikacja zapytania jako ciąg operacji zbiorowych (suma / przekrój) tagów związanych ze strumieniem.
+    - Specyfikacja zapytania jako ciąg operacji zbiorowych (suma / przekrój / różnica) tagów związanych ze strumieniem.
     - Wybór zakresu i kroku czasu, na którym ma być wykonane zapytanie.
 - Wizualizacja graficzna zapytań danych.
     - Wybór formy przedstawiania danych - rysowanie wykresu / tabeli w czasie.
