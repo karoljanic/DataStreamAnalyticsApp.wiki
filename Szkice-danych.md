@@ -1,0 +1,15 @@
+# Czym są szkice danych?
+Są to struktury służące do analizy dużych strumieni danych, które pomagają w przybliżonym i efektywnym przetwarzaniu informacji w czasie rzeczywistym. Nie zachowują one dokładnych wartości. Zamiast tego gromadzą statystyki, które mogą być analizowane w szybki sposób.
+
+# Sposób implementacji szkiców danych
+Implementacja została oparta na pracy [Eficient framework for operating on data sketches](https://www.vldb.org/pvldb/vol16/p1967-lemiesz.pdf), w której przedtstawiony został efektywny algorytm tworzenia szkiców, które pozwalają na operacje teoriomnogościowe. Jest ona rozszerzeniem pracy [On the algebra of data sketches](https://vldb.org/pvldb/vol14/p1655-lemiesz.pdf).
+
+# Dobór odpowiedniego algorytmu i języka programowania
+W celu wyboru odpowiednego algorytmu tworzenia szkiców danych oraz języka programowania, który będzie wystarczająco szybki oraz elastyczny zaimplementowano dwa szkice danych - _ExpSketch_ oraz _FastExpSketch_ - w dwóch językach - _Python_ oraz _C++_. Przeanalizowano ich możliwości. Wyniki testów przedtawiają poniższe wykresy:
+
+![Wykres 1](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/charts/python/comparisons-python.png)
+
+![Wykres 2](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/charts/cpp/comparisons-cpp.png)
+
+![Wykres 3](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/charts/times-fast-exp-sketch-python-cpp.png)
+
