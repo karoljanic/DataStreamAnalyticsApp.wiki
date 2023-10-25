@@ -35,7 +35,7 @@ W zakresie systemu znajduje się pobieranie danych z wybranych stron internetowy
     - Zastosowanie zapytania dla innego przedziału czasowego.
     - Modyfikowanie / Usuwanie zapisanych zapytań.
 - Konta administratorskie o większym uprzywilejowaniu 
-    - Możliwość modyfikacji zapytań znajdujących się na stronie głównej aplikacji
+    - Możliwość modyfikacji gotowych zapytań znajdujących się na stronie głównej aplikacji
 
 ## Niefunkcjonalne
 - Nadążanie przetwarzania za codziennym przypływem danych
