@@ -45,3 +45,5 @@ W zakresie systemu znajduje się pobieranie danych z wybranych stron internetowy
 - Bezpieczeństwo przechowywanych danych
 
 # Przypadki użycia 
+![uml drawio](https://github.com/karoljanic/DataStreamAnalyticsApp/assets/82039813/5f1f3bba-0c87-4422-8419-af957b968a05)
+
