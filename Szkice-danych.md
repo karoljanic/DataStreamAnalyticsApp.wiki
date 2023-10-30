@@ -7,9 +7,9 @@ Implementacja została oparta na pracy [Eficient framework for operating on data
 # Dobór odpowiedniego algorytmu i języka programowania
 W celu wyboru odpowiednego algorytmu tworzenia szkiców danych oraz języka programowania, który będzie wystarczająco szybki oraz elastyczny zaimplementowano dwa szkice danych - _ExpSketch_ oraz _FastExpSketch_ - w dwóch językach - _Python_ oraz _C++_. Przeanalizowano ich możliwości. Wyniki testów przedtawiają poniższe wykresy:
 
-![Wykres 1](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/charts/python/comparisons-python.png)
+![Wykres 1](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/investigation/charts/python/comparisons-python.png)
 
-![Wykres 2](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/charts/cpp/comparisons-cpp.png)
+![Wykres 2](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/investigation/charts/cpp/comparisons-cpp.png)
 
 ![Wykres 3](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/charts/times-fast-exp-sketch-python-cpp.png)
 
