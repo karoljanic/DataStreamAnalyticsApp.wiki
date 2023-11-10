@@ -33,7 +33,7 @@
 - `/auth` - autoryzacja, logowanie, rejestracja
 - `/user` - wyświetlanie i zarządzanie profilem użytkownika
 - `/stream` - dostępne strumienie i dostępne w danym strumieniu tagi
-- `/query` - odczytywanie zapytań (użytkownika lub publicznych) i zarządzanie nimi oraz żądanie wykonania zapytania i zwrócenia wyników\
+- `/query` - odczytywanie zapytań (użytkownika lub publicznych) i zarządzanie nimi oraz żądanie wykonania zapytania i zwrócenia wyników
 	- Kwerendy będą przyjmowane w postaci JSONa reprezentującego drzewo zapytania.
 - `/sketch` - zapisywanie nowych szkiców danych 
 	- Ta część API nie powinna być widoczna z poziomu normalnego użytkownika. Dostęp powinna mieć jedynie odpowiednio autoryzowana aplikacja Scrapera 
