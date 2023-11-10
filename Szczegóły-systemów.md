@@ -4,9 +4,9 @@
 
 ## Frontend
 ### Główne widoki 
-- Dashboard / Strona Główna - wyświetlanie popularnych zapytań i możliwość przejścia do innych widoków
-- Profil użytkownika - modyfikowanie informacji o swoim profilu, wyświetlanie i przechodzenie do zapisanych zapytań
-- Widok zapytania - tworzenie, modyfikowanie zapytania i wyświetlanie jego wyniku 
+- Dashboard / Strona Główna - wyświetlanie popularnych zapytań i możliwość przejścia do innych widoków - https://github.com/karoljanic/DataStreamAnalyticsApp/issues/14
+- Profil użytkownika - modyfikowanie informacji o swoim profilu, wyświetlanie i przechodzenie do zapisanych zapytań - https://github.com/karoljanic/DataStreamAnalyticsApp/issues/17
+- Widok zapytania - tworzenie, modyfikowanie zapytania i wyświetlanie jego wyniku - https://github.com/karoljanic/DataStreamAnalyticsApp/issues/13
 
 ### Tworzenie zapytań
 - Drzewo zapytań będzie układane graficznie "z bloczków". Dostajemy listę dostępnych tagów i operacji, które mogą być układane dowolnie.
@@ -17,6 +17,7 @@
 
 ## Backend 
 ### Minimalne modele
+- https://github.com/karoljanic/DataStreamAnalyticsApp/issues/23
 - Szkic danych
 	- Strumień danych, z którego pochodzi
 	- Dzień z którego pochodzi 	
@@ -31,9 +32,12 @@
 
 ### Interfejs
 - `/auth` - autoryzacja, logowanie, rejestracja
+	- https://github.com/karoljanic/DataStreamAnalyticsApp/issues/22
 - `/user` - wyświetlanie i zarządzanie profilem użytkownika
 - `/stream` - dostępne strumienie i dostępne w danym strumieniu tagi
 - `/query` - odczytywanie zapytań (użytkownika lub publicznych) i zarządzanie nimi oraz żądanie wykonania zapytania i zwrócenia wyników
 	- Kwerendy będą przyjmowane w postaci JSONa reprezentującego drzewo zapytania.
+	- https://github.com/karoljanic/DataStreamAnalyticsApp/issues/21
 - `/sketch` - zapisywanie nowych szkiców danych 
 	- Ta część API nie powinna być widoczna z poziomu normalnego użytkownika. Dostęp powinna mieć jedynie odpowiednio autoryzowana aplikacja Scrapera 
+	- https://github.com/karoljanic/DataStreamAnalyticsApp/issues/24
