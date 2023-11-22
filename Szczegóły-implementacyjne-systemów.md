@@ -22,11 +22,11 @@
 ### Minimalne modele
 - https://github.com/karoljanic/DataStreamAnalyticsApp/issues/23
 - Szkic danych
-	- Strumień danych, z którego pochodzi
 	- Dzień z którego pochodzi 	
 	- Tag, który jest zliczany przez ten szkic
+	- Typ danych, które zawiera szkic
 	- Faktyczna reprezentacja szkicu danych
-	- Strumień, dzień i tag są unikalne dla każdego szkicu
+	- Dzień, tag i typ są unikalne dla każdego szkicu
 - Zapisane zapytania
 	- Autor zapytania
 	- Reprezentacja zapytania (pewnie w formie JSONa, tak jak zostało otrzymane od użytkownika)
