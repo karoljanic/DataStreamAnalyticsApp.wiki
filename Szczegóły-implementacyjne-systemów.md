@@ -1,3 +1,6 @@
+![diagramsekwencjiscrape drawio](https://github.com/karoljanic/DataStreamAnalyticsApp/assets/82039813/13c5409f-b35a-4815-a3c4-2d917bb6c8bf)
+![diagramsekwencji drawio](https://github.com/karoljanic/DataStreamAnalyticsApp/assets/82039813/90f9b414-2f7b-4300-b7e6-9f57f767176f)
+
 ### Słowniczek
 - Tagi - strumień danych składa się z ciągu elementów powiązanych z tagami. Na przykład po otrzymaniu oferty `Python Web developer - pełny etat`, przydzielimy mu tagi `Python`, `Web`, `Pełny etat`.  
 - Zapytanie - składa się z tagów połączonych ze sobą operacjami zbiorowymi. Na przykład może wyglądać w postaci `(Java suma Python) przekrój Web developer`, które oznacza że chcemy otrzymać ile jest takich ofert pracy, że mają tag `Web developer` i jednocześnie tag `Java` lub `Python`.
