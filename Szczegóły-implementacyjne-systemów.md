@@ -1,5 +1,6 @@
 ![diagramsekwencji drawio](https://github.com/karoljanic/DataStreamAnalyticsApp/assets/82039813/dc3f7325-9e0b-4724-979f-e90873606616)
 ![diagramsekwencjiscrape drawio](https://github.com/karoljanic/DataStreamAnalyticsApp/assets/82039813/6a55abed-e1fd-4e5a-860f-d67c57892039)
+![AktywnosciUML drawio](https://github.com/karoljanic/DataStreamAnalyticsApp/assets/82039813/159eb246-ecc4-4997-bf32-353e2a894c61)
 
 ### Słowniczek
 - Tagi - strumień danych składa się z ciągu elementów powiązanych z tagami. Na przykład po otrzymaniu oferty `Python Web developer - pełny etat`, przydzielimy mu tagi `Python`, `Web`, `Pełny etat`.  
