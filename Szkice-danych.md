@@ -14,7 +14,7 @@ W celu wyboru odpowiednego algorytmu tworzenia szkiców danych oraz języka prog
 
 ![Wykres 3](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/investigation/charts/times-fast-exp-sketch-python-cpp.png)
 
-#### Wniosek:
+### Wniosek:
 Powyższe wykresy potwierdzają oczekiwaną przewagę FastExpSketch nad ExpSketch oraz języka C++ nad Pythonem.
 
 ## Konwersja drzewa wyrażenia do postaci FDNF
@@ -23,4 +23,4 @@ Postać DNF(disjuntive normal form) sekwencji operacji na $k$ zbiorach to posta�
 Postać FDNF(disjuntive normal form) rozszerza postać DNF o jeden warunek - w każdej koniunkcji musi wystąpić każdy zbiór lub jego dopełnienie.
 
 ### Drzewo wyrażenia
-Załóżmy, że danymi wejściowymi jest drzewo w którym wierzchołki zawierają operację na zbiorach(suma, przekrój, różnica, różnica symetryczna, dopełnienie) a dzieci opisują argumenty tej operacji(wierzchołek może mieć albo 1 albo 2 dzieci). Wierzchołki bez dzieci są literałami identyfikującymi dany zbiór. 
+Drzewo wyrażenia jest strukturą w której wierzchołki zawierają informację o operacji na zbiorach(suma, przekrój, różnica, różnica symetryczna, dopełnienie) a dzieci opisują argumenty tej operacji(wierzchołek może mieć albo 1 albo 2 dzieci). Wierzchołki bez dzieci są reperezentują zbiór. Niech $k$ będzie liczbą różnych zbiorów występujących w drzewie a $n$ liczbą wszystkich wykonywanych operacji(liczba wierzchołków niebędących liśćmi).
