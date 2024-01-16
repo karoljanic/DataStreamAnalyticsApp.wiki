@@ -43,3 +43,16 @@ $A^C \cap B \cap C^C:\\ \\ \quad 00000100$
 $A^C \cap B^C \cap C:\\ \\ \quad 00000010$
 
 $A^C \cap B^C \cap C^C: \quad 00000001$
+
+Łatwo zauważyć, że tak skonstruowane klauzule reprezentują zbiory rozłączne. Zatem alternatywa klauzul może być wyliczana jako alternatywa
+ciągów bitowych je reprezentujących(bit po bicie). Dodatkowo mając dany ciąg łatwo wyodrębnić w nim kolejne klauzule.
+
+W takie reprezentacji zbiory A, B, C mają następujące postacie:
+
+$A: 11110000$
+
+$B: 11001100$
+
+$C: 10101010$
+
+Ponadto operacje wykonywane na zbiorach przenoszą się na operacje wykonywane bit po bicie na ciągach je reprezentujących.
