@@ -66,4 +66,5 @@ Konwersję reprezentacji na klauzule można wykonać rekurencyjnie dzieląc w ka
 Dodatkowo przy powrocie w górę drzewa rekursji możemy łączyć klauzule jeśli oba poddrzewa zostały dodane do alternatywy wynikowej. Zmniejszy to liczbę klauzul, która będzie analizowana w algorytmie estymującym moc wyrażenia zapisanego w drzewie.
 
 Złożoność obliczeniowa: $O(k \cdot 2^k + n \cdot 2^k + 2^k) = O((k+n+1) \cdot 2^k)$
+
 Złożoność pamięciowa: $O(k \cdot 2^k)$
