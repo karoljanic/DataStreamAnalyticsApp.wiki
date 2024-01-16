@@ -56,3 +56,14 @@ $B: 11001100$
 $C: 10101010$
 
 Ponadto operacje wykonywane na zbiorach przenoszą się na operacje wykonywane bit po bicie na ciągach je reprezentujących.
+
+Podsumowując powyższe obserwacje, algorytm wyznaczania postaci FDNF na podstawie drzewa wyrażenia składa sie z:
+1. Wyznaczenia reprezentacji $k$ zbiorów jako ciągów $2^k$ bitowych.
+2. Wykonania na reprezentacjach $n$ zadanych w wezłach drzewa operacji.
+3. Konwersji reprezentacji na klauzule.
+
+Konwersję reprezentacji na klauzule można wykonać rekurencyjnie dzieląc w każdym kroku ciąg na pół oraz odkładając najstarszy bit w tablicy reprezentującej klauzulę. Gdy ciąg ma długość 1 to rekurencja kończy się. Jeśli ostatni bit to 1 to tablicę dodajemy to wynikowej alternatywy klauzul.
+Dodatkowo przy powrocie w górę drzewa rekursji możemy łączyć klauzule jeśli oba poddrzewa zostały dodane do alternatywy wynikowej. Zmniejszy to liczbę klauzul, która będzie analizowana w algorytmie estymującym moc wyrażenia zapisanego w drzewie.
+
+Złożoność obliczeniowa: $O(k \cdot 2^k + n \cdot 2^k + 2^k) = O((k+n+1) \cdot 2^k)$
+Złożoność pamięciowa: $O(k \cdot 2^k)$
