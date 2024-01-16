@@ -23,4 +23,4 @@ Postać DNF(disjuntive normal form) sekwencji operacji na $k$ zbiorach to posta�
 Postać FDNF(disjuntive normal form) rozszerza postać DNF o jeden warunek - w każdej koniunkcji musi wystąpić każdy zbiór lub jego dopełnienie.
 
 ### Drzewo wyrażenia
-Drzewo wyrażenia jest strukturą w której wierzchołki zawierają informację o operacji na zbiorach(suma, przekrój, różnica, różnica symetryczna, dopełnienie) a dzieci opisują argumenty tej operacji(wierzchołek może mieć albo 1 albo 2 dzieci). Wierzchołki bez dzieci są reperezentują zbiór. Niech $k$ będzie liczbą różnych zbiorów występujących w drzewie a $n$ liczbą wszystkich wykonywanych operacji(liczba wierzchołków niebędących liśćmi).
+Drzewo wyrażenia jest strukturą w której wierzchołki zawierają informację o operacji na zbiorach(suma, przekrój, różnica, różnica symetryczna, dopełnienie) a dzieci opisują argumenty tej operacji(wierzchołek może mieć albo 1 albo 2 dzieci). Wierzchołki bez dzieci są reperezentują zbiór. Niech $k$ będzie liczbą różnych zbiorów występujących w drzewie a $n$ liczbą wszystkich wykonywanych operacji(liczbą wierzchołków niebędących liściem).
