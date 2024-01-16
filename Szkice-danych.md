@@ -14,7 +14,8 @@ W celu wyboru odpowiednego algorytmu tworzenia szkiców danych oraz języka prog
 
 ![Wykres 3](https://github.com/karoljanic/DataStreamAnalyticsApp/blob/main/data-sketches/investigation/charts/times-fast-exp-sketch-python-cpp.png)
 
-#### Powyższe wykresy potwierdzają oczekiwaną przewagę FastExpSketch nad ExpSketch oraz języka C++ nad Pythonem.
+### Wniosek
+Powyższe wykresy potwierdzają oczekiwaną przewagę FastExpSketch nad ExpSketch oraz języka C++ nad Pythonem.
 
 ## Konwersja drzewa wyrażenia do postaci FDNF
 Postać FDNF(full disjuntive normal form) to postać alternatyw klauzul, gdzie kaluzule są postaci koniunkcji literałów, gdze literałem jest zbiór lub jego dopełnienie, np.: $A \cup B = A \cap B^C\ \cup\ A^C \cap B\ \cup\ A \cap B$
