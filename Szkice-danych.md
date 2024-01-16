@@ -24,3 +24,22 @@ Postać FDNF(disjuntive normal form) rozszerza postać DNF o jeden warunek - w k
 
 ### Drzewo wyrażenia
 Drzewo wyrażenia jest strukturą w której wierzchołki zawierają informację o operacji na zbiorach(suma, przekrój, różnica, różnica symetryczna, dopełnienie) a dzieci opisują argumenty tej operacji(wierzchołek może mieć albo 1 albo 2 dzieci). Wierzchołki bez dzieci są reperezentują zbiór. Niech $k$ będzie liczbą różnych zbiorów występujących w drzewie a $n$ liczbą wszystkich wykonywanych operacji(liczbą wierzchołków niebędących liściem).
+
+### Konwersja
+Ponieważ w klauzuli każdy z $k$ zbiorów lub jego dopełnień musi wystąpić to różnych klauzul jest $2^k$. Oznaczmy je w następujący sposób przedstawiony na przykładzie dla $k=3$ - zbiory A,B,C:
+
+$A \cap B \cap C:\\ \qquad 10000000$
+
+$A \cap B \cap C^C: \qquad 01000000$
+
+$A \cap B^C \cap C: \qquad 00100000$
+
+$A \cap B^C \cap C^C:\\ \\ \quad 00010000$
+
+$A^C \cap B \cap C:\\ \\ \\ \\ \quad 00001000$
+
+$A^C \cap B \cap C^C:\\ \\ \quad 00000100$
+
+$A^C \cap B^C \cap C:\\ \\ \quad 00000010$
+
+$A^C \cap B^C \cap C^C: \quad 00000001$
